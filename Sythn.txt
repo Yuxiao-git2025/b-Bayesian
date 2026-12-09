@@ -1,0 +1,16 @@
+[Random-Seed]: 8
+[Simulated-Catalog]: 7013 events; 14 segments
+
+[Do Inversion...]
+[b-Bayesian]: 
+	Events: 7013
+	Mag-Bins: 44
+	Time-Bins: 80
+[Stationary]: b=1.05  μ=1.34  σ=0.30
+[Priors]: β=[1.2 4.6]  μ=[0.0 4.0]  σ=[0.001 0.500]
+
+[Do Samplings...]
+[Final]:
+	Spend: 11.4 (sec)
+	Samples: 9000
+[Segments]: 14
