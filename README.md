@@ -1,8 +1,29 @@
 # b-Bayesian
 
 <img width="1350" height="450" alt="Fig1" src="https://github.com/user-attachments/assets/c34670ce-044e-44e8-94db-b7b2575bd04b" />
-<img width="1519" height="800" alt="Fig2" src="https://github.com/user-attachments/assets/bee03be9-18ac-466e-bf73-7b837a5127e7" />
+<img width="1319" height="700" alt="Fig2" src="https://github.com/user-attachments/assets/bee03be9-18ac-466e-bf73-7b837a5127e7" />
 <img width="1150" height="685" alt="Fig3" src="https://github.com/user-attachments/assets/a4adaf73-82a6-413a-856f-8d9202cf3002" />
+
+```matlab
+
+[Random-Seed]: 8
+[Simulated-Catalog]: 7013 events; 14 segments
+
+[Do Inversion...]
+[b-Bayesian]: 
+	Events: 7013
+	Mag-Bins: 44
+	Time-Bins: 80
+[Stationary]: b=1.05  μ=1.34  σ=0.30
+[Priors]: β=[1.2 4.6]  μ=[0.0 4.0]  σ=[0.001 0.500]
+
+[Do Samplings...]
+[Final]:
+	Spend: 11.4 (sec)
+	Samples: 9000
+[Segments]: 14
+```
+
 # b-Bayesian: temporal b-value and detectability from earthquake catalogs
 
 Implementation of the transdimensional Bayesian inversion of the temporal
